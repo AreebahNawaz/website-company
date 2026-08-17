@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <!-- Navy bracket-i mark -->
+  <!-- Left vertical bar of bracket -->
+  <rect x="72" y="48" width="22" height="104" fill="#1B3A6B" rx="3"/>
+  <!-- Top horizontal bar -->
+  <rect x="72" y="48" width="82" height="22" fill="#1B3A6B" rx="3"/>
+  <!-- Bottom horizontal bar -->
+  <rect x="72" y="130" width="82" height="22" fill="#1B3A6B" rx="3"/>
+
+  <!-- Crimson dot (the "i" dot) -->
+  <circle cx="196" cy="72" r="26" fill="#C8102E"/>
+
+  <!-- Speed lines (long navy, then shorter crimson) -->
+  <!-- Navy lines -->
+  <rect x="72" y="166" width="170" height="11" fill="#1B3A6B" rx="2"/>
+  <rect x="72" y="182" width="145" height="8"  fill="#1B3A6B" rx="2"/>
+  <!-- Crimson tapered lines -->
+  <rect x="72" y="195" width="120" height="7"  fill="#C8102E" rx="2"/>
+  <rect x="72" y="207" width="90"  height="6"  fill="#C8102E" rx="2"/>
+  <rect x="72" y="218" width="64"  height="5"  fill="#C8102E" rx="2"/>
+  <rect x="72" y="228" width="42"  height="4"  fill="#C8102E" rx="2"/>
+
+  <!-- Wordmark: IRAB TECHNOLOGIES -->
+  <text x="50" y="272" font-family="'Arial Black','Arial',sans-serif" font-weight="900"
+        font-size="28" fill="#1B3A6B" letter-spacing="1">IRAB TECHNOLOGIES</text>
+  <!-- Tagline -->
+  <text x="60" y="295" font-family="'Arial','sans-serif'" font-weight="400"
+        font-size="11" fill="#C8102E" letter-spacing="3.5">INNOVATE–TRANSFORM–INSPIRE</text>
+</svg>
