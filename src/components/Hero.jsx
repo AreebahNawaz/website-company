@@ -53,7 +53,7 @@ function MagneticBtn({ href, children, primary }) {
           ? 'inline-flex items-center gap-2.5 rounded-full font-semibold px-8 py-4 relative overflow-hidden group text-white shadow-lg'
           : 'inline-flex items-center gap-2.5 rounded-full border-2 border-white/15 px-8 py-4 text-paper hover:border-accent/50 transition-all relative overflow-hidden group backdrop-blur-sm'
       }
-      style={primary ? { background: 'linear-gradient(135deg, #C8102E 0%, #A00D24 100%)' } : {}}
+      style={primary ? { background: 'linear-gradient(135deg, #E8503A 0%, #D84632 100%)' } : {}}
     >
       <span className="relative z-10 flex items-center gap-2.5">{children}</span>
       {primary && (
@@ -80,7 +80,7 @@ export default function Hero() {
         <div
           className="absolute w-[900px] h-[900px] rounded-full opacity-20"
           style={{
-            background: 'radial-gradient(circle, #1B3A6B 0%, transparent 65%)',
+            background: 'radial-gradient(circle, #1E4364 0%, transparent 65%)',
             top: '-15%',
             left: '-10%',
             filter: 'blur(80px)',
@@ -89,7 +89,7 @@ export default function Hero() {
         <div
           className="absolute w-[700px] h-[700px] rounded-full opacity-15"
           style={{
-            background: 'radial-gradient(circle, #C8102E 0%, transparent 65%)',
+            background: 'radial-gradient(circle, #E8503A 0%, transparent 65%)',
             bottom: '10%',
             right: '-5%',
             filter: 'blur(90px)',
@@ -118,8 +118,8 @@ export default function Hero() {
         <motion.div
           className="inline-flex items-center gap-2 mb-8 px-5 py-2 rounded-full border backdrop-blur-md"
           style={{
-            borderColor: 'rgba(200,16,46,0.3)',
-            background: 'rgba(13,27,42,0.6)',
+            borderColor: 'rgba(232,80,58,0.3)',
+            background: 'rgba(27,59,93,0.6)',
           }}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

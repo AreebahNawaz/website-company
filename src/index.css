@@ -2,23 +2,23 @@
 @import "tailwindcss";
 
 @theme {
-  /* ── IRAB Tech brand palette (navy + crimson) - NO NEON ── */
-  --color-bg:         #0D1B2A;
-  --color-bg-deep:    #080F18;
-  --color-surface:    #152842;
-  --color-surface-hi: #1D3251;
+  /* ── IRAB Tech brand palette (navy + orange) ── */
+  --color-bg:         #1B3B5D;
+  --color-bg-deep:    #152E48;
+  --color-surface:    #224564;
+  --color-surface-hi: #2A5070;
   --color-line:       rgba(255,255,255,0.08);
 
-  --color-paper:      #E8EEF5;
-  --color-paper-dim:  #7A8FA8;
+  --color-paper:      #FFFFFF;
+  --color-paper-dim:  #8BA3BE;
 
-  /* primary = navy blue from logo */
-  --color-primary:    #1B3A6B;
-  --color-primary-hi: #2450A0;
+  /* primary = navy blue */
+  --color-primary:    #1E4364;
+  --color-primary-hi: #2A5070;
 
-  /* accent = crimson red from logo - NO GLOW */
-  --color-accent:     #C8102E;
-  --color-accent-dim: #A00D24;
+  /* accent = orange/coral */
+  --color-accent:     #E8503A;
+  --color-accent-dim: #D84632;
 
   --font-display: "Space Grotesk", "Inter", sans-serif;
   --font-body: "Inter", sans-serif;

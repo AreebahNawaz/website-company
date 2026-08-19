@@ -26,7 +26,7 @@ function MagneticSocial({ href, label }) {
       onMouseLeave={onMouseLeave}
       className="inline-grid place-items-center w-9 h-9 rounded-full border mt-5 text-paper-dim"
       aria-label={label}
-      whileHover={{ scale: 1.2, color: '#C8102E', borderColor: 'rgba(200,16,46,0.5)' }}
+      whileHover={{ scale: 1.2, color: '#E8503A', borderColor: 'rgba(232,80,58,0.5)' }}
       whileTap={{ scale: 0.95 }}
     >
       <LinkedinGlyph />
@@ -66,7 +66,7 @@ function TeamCard({ member, index }) {
         <div className="relative mx-auto w-24 h-24 mb-6">
           <motion.div
             className="absolute inset-0 rounded-full border-2"
-            style={{ borderColor: 'rgba(200,16,46,0.2)' }}
+            style={{ borderColor: 'rgba(232,80,58,0.2)' }}
             animate={{
               scale: [1, 1.15, 1],
               opacity: [0.4, 0, 0.4],
@@ -80,8 +80,7 @@ function TeamCard({ member, index }) {
           />
           <div
             className="w-full h-full rounded-full grid place-items-center font-display text-2xl font-bold text-white group-hover:scale-105 transition-transform duration-400"
-            style={{
-              background: 'linear-gradient(135deg, #1B3A6B 0%, #C8102E 100%)',
+            style={{ background: 'linear-gradient(135deg, #E8503A 0%, #D84632 100%)',
               boxShadow: '0 8px 30px rgba(0,0,0,0.4)',
             }}
           >

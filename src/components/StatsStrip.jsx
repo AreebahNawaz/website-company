@@ -14,23 +14,25 @@ function StatTile({ stat }) {
       {/* Clean vertical line */}
       <div
         className="w-0.5 h-10 mb-6 rounded-full"
-        style={{ background: 'linear-gradient(to bottom, transparent, #C8102E, transparent)' }}
+        style={{ background: 'linear-gradient(to bottom, transparent, #E8503A, transparent)' }}
       />
 
-      <div className="font-display text-6xl sm:text-7xl font-bold tabular-nums text-accent mb-3">
+      <div className="font-display text-6xl sm:text-7xl font-bold tabular-nums mb-3" style={{ color: '#1E4364' }}>
         {display}
       </div>
 
       <div className="text-center">
         {stat.label.split(' ').map((word, i) => (
-          <div key={i} className="text-sm font-medium text-paper-dim uppercase tracking-wider">
+          <div key={i} className="text-sm font-medium uppercase tracking-wider" style={{ color: '#5A6F85' }}>
             {word}
           </div>
         ))}
       </div>
 
-      {/* Bottom accent mark */}
-      <div className="mt-5 w-12 h-0.5 bg-gradient-to-r from-transparent via-accent to-transparent opacity-40" />
+      <div
+        className="mt-5 w-12 h-0.5 bg-gradient-to-r from-transparent via-accent to-transparent opacity-40"
+        style={{ background: 'linear-gradient(to right, transparent, #E8503A, transparent)', opacity: 0.4 }}
+      />
     </div>
   )
 }
@@ -51,8 +53,8 @@ export default function StatsStrip() {
     <motion.section
       className="relative overflow-hidden border-y"
       style={{
-        borderColor: 'rgba(255,255,255,0.06)',
-        background: 'linear-gradient(to right, #080F18 0%, #0D1B2A 50%, #080F18 100%)',
+        borderColor: 'rgba(0,0,0,0.08)',
+        background: '#E5DED0',
       }}
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
@@ -62,11 +64,11 @@ export default function StatsStrip() {
       {/* Fade masks */}
       <div
         className="absolute left-0 top-0 bottom-0 w-40 z-10 pointer-events-none"
-        style={{ background: 'linear-gradient(to right, #080F18, transparent)' }}
+        style={{ background: 'linear-gradient(to right, #E5DED0, transparent)' }}
       />
       <div
         className="absolute right-0 top-0 bottom-0 w-40 z-10 pointer-events-none"
-        style={{ background: 'linear-gradient(to left, #080F18, transparent)' }}
+        style={{ background: 'linear-gradient(to left, #E5DED0, transparent)' }}
       />
 
       {/* Section label */}
@@ -77,7 +79,7 @@ export default function StatsStrip() {
         viewport={{ once: true }}
         transition={{ duration: 0.7, delay: 0.2 }}
       >
-        <span className="eyebrow text-accent">Our Impact in Numbers</span>
+        <span className="eyebrow" style={{ color: '#E8503A' }}>Our Impact in Numbers</span>
       </motion.div>
 
       {/* Infinite ticker */}
@@ -96,7 +98,7 @@ export default function StatsStrip() {
       <motion.div
         className="h-0.5 mx-auto mb-10 rounded-full"
         style={{
-          background: 'linear-gradient(to right, transparent, #C8102E, #1B3A6B, transparent)',
+          background: 'linear-gradient(to right, transparent, #E8503A, #1E4364, transparent)',
           maxWidth: '500px',
         }}
         initial={{ scaleX: 0 }}

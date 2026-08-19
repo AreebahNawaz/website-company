@@ -15,13 +15,13 @@ function AnimatedInput({ as: Tag = 'input', className = '', ...props }) {
         className={`w-full rounded-lg px-5 py-4 text-sm placeholder:text-paper-dim/40 outline-none transition-all duration-400 ${className}`}
         style={{
           background: 'rgba(21,40,66,0.3)',
-          border: `2px solid ${focused ? 'rgba(200,16,46,0.5)' : 'rgba(255,255,255,0.08)'}`,
+          border: `2px solid ${focused ? 'rgba(232,80,58,0.5)' : 'rgba(255,255,255,0.08)'}`,
         }}
       />
       {focused && (
         <motion.div
           className="absolute bottom-0 left-0 h-0.5"
-          style={{ background: '#C8102E' }}
+          style={{ background: '#E8503A' }}
           initial={{ width: 0 }}
           animate={{ width: '100%' }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -121,7 +121,7 @@ export default function Contact() {
             <motion.button
               type="submit"
               className="w-full rounded-full font-semibold px-8 py-4 relative overflow-hidden group text-white shadow-lg"
-              style={{ background: 'linear-gradient(135deg, #C8102E 0%, #A00D24 100%)' }}
+              style={{ background: 'linear-gradient(135deg, #E8503A 0%, #D84632 100%)' }}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               transition={{ type: 'spring', stiffness: 350, damping: 22 }}

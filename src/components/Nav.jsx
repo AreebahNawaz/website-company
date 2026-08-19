@@ -73,7 +73,7 @@ export default function Nav() {
         <motion.a
           href="#contact"
           className="hidden md:inline-flex items-center rounded-full text-sm font-semibold px-5 py-2.5 relative overflow-hidden group text-white"
-          style={{ background: 'linear-gradient(135deg, #C8102E 0%, #A00D24 100%)' }}
+          style={{ background: 'linear-gradient(135deg, #E8503A 0%, #D84632 100%)' }}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.97 }}
           transition={{ type: 'spring', stiffness: 300, damping: 20 }}
@@ -127,7 +127,7 @@ export default function Nav() {
                 href="#contact"
                 onClick={() => setOpen(false)}
                 className="inline-flex justify-center rounded-full text-white text-sm font-semibold px-5 py-2.5"
-                style={{ background: 'linear-gradient(135deg, #C8102E 0%, #A00D24 100%)' }}
+                style={{ background: 'linear-gradient(135deg, #E8503A 0%, #D84632 100%)' }}
                 variants={{ hidden: { x: -20, opacity: 0 }, visible: { x: 0, opacity: 1 } }}
               >
                 Get In Touch
